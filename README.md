@@ -45,3 +45,5 @@ A plummer block works by supporting a rotating shaft using a bearing. The bearin
 
 **9. RESULT:**
 Thus, the plummer block assembly was successfully completed, and its construction and working were studied.
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/0e00843b-32ca-4f39-897b-7858f6d9ba9b" />
+
